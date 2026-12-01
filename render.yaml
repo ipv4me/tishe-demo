@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: tishe-demo
+    runtime: static
+    branch: main
+    buildCommand: "true"
+    staticPublishPath: dist
